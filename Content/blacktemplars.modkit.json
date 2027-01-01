@@ -1,0 +1,562 @@
+{
+  "schema": 2,
+  "id": "blacktemplars",
+  "name": "Black Templars",
+  "version": "1.0.0",
+  "modkit": ">=0.5.0",
+  "gameBuilds": [
+    "7153.120364"
+  ],
+  "requires": [
+    "addFaction",
+    "structureUpgradeSlots",
+    "cloneUnit",
+    "cloneBalance",
+    "setRecruits",
+    "setResearch",
+    "recruitOptions",
+    "setUnitAppearance"
+  ],
+  "ops": [
+    {
+      "op": "addFaction",
+      "id": "blacktemplars",
+      "value": 9,
+      "name": "Black Templars",
+      "baseFaction": "SpaceMarine",
+      "icon": "blacktemplars-icon.png",
+      "armyPainter": "blacktemplars",
+      "heroes": [
+        "unit_bt_helbrecht"
+      ]
+    },
+    {
+      "op": "cloneStructure",
+      "structure": "bdg_bt_armoury_s1",
+      "template": "bdg_spm_production2_s1",
+      "faction": "blacktemplars",
+      "inheritUpgradeSlots": false
+    },
+    {
+      "op": "cloneStructure",
+      "structure": "bdg_bt_barracks_s1",
+      "template": "bdg_spm_production1_s1",
+      "faction": "blacktemplars",
+      "inheritUpgradeSlots": false
+    },
+    {
+      "op": "cloneStructure",
+      "structure": "bdg_bt_sanctum_s1",
+      "template": "bdg_spm_production3_s1",
+      "faction": "blacktemplars",
+      "inheritUpgradeSlots": false
+    },
+    {
+      "op": "cloneStructure",
+      "structure": "bdg_bt_hq_s1",
+      "template": "bdg_spm_hq_s1",
+      "faction": "blacktemplars",
+      "inheritUpgradeSlots": false
+    },
+    {
+      "op": "startingStructureOverride",
+      "faction": "blacktemplars",
+      "template": "bdg_spm_hq_s1",
+      "structure": "bdg_bt_hq_s1"
+    },
+    {
+      "op": "cloneUnit",
+      "unit": "unit_bt_crusaders",
+      "template": "unit_spm_asintercessor_chainswd_default",
+      "faction": "SpaceMarine",
+      "squadSize": 8,
+      "cost": {
+        "Requisition": 440,
+        "Power": 0
+      },
+      "buildTime": 19,
+      "requisitionUpkeep": 36,
+      "population": 8,
+      "armor": 4
+    },
+    {
+      "op": "cloneUnit",
+      "unit": "unit_bt_brethren",
+      "template": "unit_spm_bladeguard_default",
+      "faction": "SpaceMarine",
+      "squadSize": 4,
+      "cost": {
+        "Requisition": 520,
+        "Power": 30
+      },
+      "buildTime": 24,
+      "requisitionUpkeep": 45,
+      "population": 8,
+      "armor": 5
+    },
+    {
+      "op": "cloneUnit",
+      "unit": "unit_bt_champion",
+      "template": "unit_spm_bladeguard_default",
+      "faction": "SpaceMarine",
+      "squadSize": 1,
+      "cost": {
+        "Requisition": 500,
+        "Power": 40
+      },
+      "buildTime": 28,
+      "requisitionUpkeep": 40,
+      "population": 5,
+      "armor": 6
+    },
+    {
+      "op": "cloneUnit",
+      "unit": "unit_bt_redemptor",
+      "template": "unit_spm_dreadnoughtrdm_onsgatling_default",
+      "faction": "SpaceMarine",
+      "cost": {
+        "Requisition": 565,
+        "Power": 65
+      },
+      "buildTime": 30,
+      "requisitionUpkeep": 50,
+      "population": 12,
+      "armor": 8
+    },
+    {
+      "op": "cloneUnit",
+      "unit": "unit_bt_gladiator",
+      "template": "unit_spm_gladiator_reaper_default",
+      "faction": "SpaceMarine",
+      "cost": {
+        "Requisition": 630,
+        "Power": 70
+      },
+      "buildTime": 30,
+      "requisitionUpkeep": 50,
+      "population": 12,
+      "armor": 9
+    },
+    {
+      "op": "cloneUnit",
+      "unit": "unit_bt_repulsor",
+      "template": "unit_spm_repulsorexec_plasmainci_default",
+      "faction": "SpaceMarine",
+      "cost": {
+        "Requisition": 735,
+        "Power": 90
+      },
+      "buildTime": 45,
+      "requisitionUpkeep": 82,
+      "population": 15,
+      "armor": 10
+    },
+    {
+      "op": "cloneUnit",
+      "unit": "unit_bt_terminator",
+      "template": "unit_spm_terminator_stormbolter_default",
+      "faction": "SpaceMarine",
+      "cost": {
+        "Requisition": 585,
+        "Power": 40
+      },
+      "buildTime": 30,
+      "requisitionUpkeep": 46,
+      "population": 8,
+      "armor": 8
+    },
+    {
+      "op": "cloneUnit",
+      "unit": "unit_bt_t2_helbrecht",
+      "template": "unit_spm_termcptuniq_default",
+      "faction": "SpaceMarine",
+      "cost": {
+        "Requisition": 500,
+        "Power": 45
+      },
+      "buildTime": 28,
+      "population": 6
+    },
+    {
+      "op": "cloneUnit",
+      "unit": "unit_bt_t2_grimaldus",
+      "template": "unit_spm_chaplainuniq_default",
+      "faction": "SpaceMarine",
+      "cost": {
+        "Requisition": 500,
+        "Power": 45
+      },
+      "buildTime": 28,
+      "population": 6
+    },
+    {
+      "op": "cloneUnit",
+      "unit": "unit_bt_t2_castellan",
+      "template": "unit_spm_terminator_stormbolter_default",
+      "faction": "SpaceMarine",
+      "cost": {
+        "Requisition": 500,
+        "Power": 45
+      },
+      "buildTime": 28,
+      "population": 6,
+      "squadSize": 1,
+      "armor": 8,
+      "requisitionUpkeep": 28
+    },
+    {
+      "op": "cloneUnit",
+      "unit": "unit_bt_t3_helbrecht",
+      "template": "unit_spm_termcptuniq_default",
+      "faction": "SpaceMarine",
+      "cost": {
+        "Requisition": 850,
+        "Power": 100
+      },
+      "buildTime": 40,
+      "population": 6
+    },
+    {
+      "op": "cloneUnit",
+      "unit": "unit_bt_t3_grimaldus",
+      "template": "unit_spm_chaplainuniq_default",
+      "faction": "SpaceMarine",
+      "cost": {
+        "Requisition": 850,
+        "Power": 100
+      },
+      "buildTime": 40,
+      "population": 6
+    },
+    {
+      "op": "cloneUnit",
+      "unit": "unit_bt_t3_castellan",
+      "template": "unit_spm_terminator_stormbolter_default",
+      "faction": "SpaceMarine",
+      "cost": {
+        "Requisition": 850,
+        "Power": 100
+      },
+      "buildTime": 40,
+      "population": 6,
+      "squadSize": 1,
+      "armor": 8,
+      "requisitionUpkeep": 28
+    },
+    {
+      "op": "setUnitAppearance",
+      "unit": "unit_bt_crusaders",
+      "portrait": "portraits/unit_bt_crusaders.png"
+    },
+    {
+      "op": "setUnitAppearance",
+      "unit": "unit_bt_brethren",
+      "portrait": "portraits/unit_bt_brethren.png"
+    },
+    {
+      "op": "setUnitAppearance",
+      "unit": "unit_bt_champion",
+      "portrait": "portraits/unit_bt_champion.png"
+    },
+    {
+      "op": "setUnitAppearance",
+      "unit": "unit_bt_t2_helbrecht",
+      "portrait": "portraits/unit_bt_helbrecht.png"
+    },
+    {
+      "op": "setUnitAppearance",
+      "unit": "unit_bt_t2_grimaldus",
+      "portrait": "portraits/unit_bt_grimaldus.png"
+    },
+    {
+      "op": "setUnitAppearance",
+      "unit": "unit_bt_t2_castellan",
+      "portrait": "portraits/unit_bt_castellan.png"
+    },
+    {
+      "op": "setUnitAppearance",
+      "unit": "unit_bt_t3_helbrecht",
+      "portrait": "portraits/unit_bt_helbrecht.png"
+    },
+    {
+      "op": "setUnitAppearance",
+      "unit": "unit_bt_t3_grimaldus",
+      "portrait": "portraits/unit_bt_grimaldus.png"
+    },
+    {
+      "op": "setUnitAppearance",
+      "unit": "unit_bt_t3_castellan",
+      "portrait": "portraits/unit_bt_castellan.png"
+    },
+    {
+      "op": "setRecruits",
+      "structure": "bdg_bt_hq_s1",
+      "donor": "bdg_spm_hq_s1",
+      "recruits": [
+        {
+          "unit": "unit_bt_crusaders",
+          "template": "unit_spm_infiltrat_boltcarbine_default",
+          "cost": {
+            "Requisition": 440,
+            "Power": 0
+          },
+          "buildTime": 19
+        },
+        {
+          "unit": "unit_spm_termcptuniq_default",
+          "template": "unit_spm_termcptuniq_default"
+        },
+        {
+          "unit": "unit_bt_t2_helbrecht",
+          "template": "unit_spm_infiltrat_boltcarbine_default",
+          "cost": {
+            "Requisition": 500,
+            "Power": 45
+          },
+          "buildTime": 28
+        },
+        {
+          "unit": "unit_bt_t2_grimaldus",
+          "template": "unit_spm_infiltrat_boltcarbine_default",
+          "cost": {
+            "Requisition": 500,
+            "Power": 45
+          },
+          "buildTime": 28
+        },
+        {
+          "unit": "unit_bt_t2_castellan",
+          "template": "unit_spm_infiltrat_boltcarbine_default",
+          "cost": {
+            "Requisition": 500,
+            "Power": 45
+          },
+          "buildTime": 28
+        },
+        {
+          "unit": "unit_bt_t3_helbrecht",
+          "template": "unit_spm_infiltrat_boltcarbine_default",
+          "cost": {
+            "Requisition": 850,
+            "Power": 100
+          },
+          "buildTime": 40
+        },
+        {
+          "unit": "unit_bt_t3_grimaldus",
+          "template": "unit_spm_infiltrat_boltcarbine_default",
+          "cost": {
+            "Requisition": 850,
+            "Power": 100
+          },
+          "buildTime": 40
+        },
+        {
+          "unit": "unit_bt_t3_castellan",
+          "template": "unit_spm_infiltrat_boltcarbine_default",
+          "cost": {
+            "Requisition": 850,
+            "Power": 100
+          },
+          "buildTime": 40
+        }
+      ]
+    },
+    {
+      "op": "setRecruits",
+      "structure": "bdg_bt_barracks_s1",
+      "donor": "bdg_spm_production1_s1",
+      "recruits": [
+        {
+          "unit": "unit_bt_crusaders",
+          "template": "unit_spm_asintercessor_chainswd_default",
+          "cost": {
+            "Requisition": 440,
+            "Power": 0
+          },
+          "buildTime": 19
+        },
+        {
+          "unit": "unit_bt_brethren",
+          "template": "unit_spm_asintercessor_chainswd_default",
+          "cost": {
+            "Requisition": 520,
+            "Power": 30
+          },
+          "buildTime": 24
+        },
+        {
+          "unit": "unit_bt_champion",
+          "template": "unit_spm_asintercessor_chainswd_default",
+          "cost": {
+            "Requisition": 500,
+            "Power": 40
+          },
+          "buildTime": 28
+        },
+        {
+          "unit": "unit_spm_intercessor_boltrifle_default",
+          "template": "unit_spm_intercessor_boltrifle_default"
+        }
+      ]
+    },
+    {
+      "op": "setRecruits",
+      "structure": "bdg_bt_armoury_s1",
+      "donor": "bdg_spm_production2_s2",
+      "recruits": [
+        {
+          "unit": "unit_spm_outrider_standard_default",
+          "template": "unit_spm_outrider_standard_default",
+          "cost": {
+            "Requisition": 415,
+            "Power": 15
+          },
+          "buildTime": 18
+        },
+        {
+          "unit": "unit_bt_redemptor",
+          "template": "unit_spm_dreadnoughtrdm_onsgatling_default",
+          "cost": {
+            "Requisition": 565,
+            "Power": 65
+          },
+          "buildTime": 30
+        },
+        {
+          "unit": "unit_bt_gladiator",
+          "template": "unit_spm_gladiator_reaper_default",
+          "cost": {
+            "Requisition": 630,
+            "Power": 70
+          },
+          "buildTime": 30
+        },
+        {
+          "unit": "unit_bt_repulsor",
+          "template": "unit_spm_repulsorexec_plasmainci_default",
+          "cost": {
+            "Requisition": 735,
+            "Power": 90
+          },
+          "buildTime": 45
+        }
+      ]
+    },
+    {
+      "op": "setRecruits",
+      "structure": "bdg_bt_sanctum_s1",
+      "donor": "bdg_spm_production3_s2",
+      "recruits": [
+        {
+          "unit": "unit_spm_eradic_meltarifle_default",
+          "template": "unit_spm_eradic_meltarifle_default"
+        },
+        {
+          "unit": "unit_bt_terminator",
+          "template": "unit_spm_terminator_stormbolter_default",
+          "cost": {
+            "Requisition": 585,
+            "Power": 40
+          },
+          "buildTime": 30
+        }
+      ]
+    },
+    {
+      "op": "setResearch",
+      "structure": "bdg_bt_barracks_s1",
+      "donor": "bdg_spm_hq_s1",
+      "research": []
+    },
+    {
+      "op": "setResearch",
+      "structure": "bdg_bt_armoury_s1",
+      "donor": "bdg_spm_hq_s1",
+      "research": []
+    },
+    {
+      "op": "setResearch",
+      "structure": "bdg_bt_sanctum_s1",
+      "donor": "bdg_spm_hq_s1",
+      "research": []
+    },
+    {
+      "op": "setText",
+      "texts": {
+        "bdg_bt_hq_s1_name": "Crusade Keep",
+        "bdg_bt_hq_s1_role": "HQ",
+        "bdg_bt_hq_s1_description": "Helbrecht leads. Barracks and Armoury unlock II. Add the Sanctum and deploy II once for III.",
+        "bdg_bt_barracks_s1_name": "Crusade Barracks",
+        "bdg_bt_barracks_s1_role": "Infantry",
+        "bdg_bt_barracks_s1_description": "Train Crusaders and Intercessors. Armoury unlocks Sword Brethren and the Emperor's Champion.",
+        "bdg_bt_armoury_s1_name": "Crusade Armoury",
+        "bdg_bt_armoury_s1_role": "Vehicles",
+        "bdg_bt_armoury_s1_description": "Outriders, Redemptors and tanks. Unlocks Barracks elites and the second commander.",
+        "bdg_bt_sanctum_s1_name": "Sanctum of Heroes",
+        "bdg_bt_sanctum_s1_role": "Heavy",
+        "bdg_bt_sanctum_s1_description": "Trains Eradicators and Terminators. Unlocks the third commander once II has deployed.",
+        "bdg_bt_chapterhouse_s1_name": "Chapterhouse",
+        "bdg_bt_chapterhouse_s1_role": "Research",
+        "bdg_bt_chapterhouse_s1_description": "Research army bonuses, reserves and redeployment.",
+        "bdg_bt_redeployment_s1_name": "Thunderhawk Relay",
+        "bdg_bt_redeployment_s1_role": "Transit",
+        "bdg_bt_redeployment_s1_description": "A forward access point for reserves and redeployment.",
+        "bdg_bt_turret_s1_name": "Defence Turret",
+        "bdg_bt_turret_s1_role": "Defence",
+        "bdg_bt_turret_s1_description": "Guards approaches and resource points against nearby enemies.",
+        "bdg_bt_tower_s1_name": "Heavy Defence Turret",
+        "bdg_bt_tower_s1_role": "Defence",
+        "bdg_bt_tower_s1_description": "Provides heavy fire support. Requires the Armoury.",
+        "unit_bt_helbrecht_name": "High Marshal Helbrecht",
+        "unit_bt_helbrecht_role": "Marshal",
+        "unit_bt_helbrecht_description": "Melee +25%, AP +1. Battle Cry grants nearby melee infantry +8% melee speed for 8s.",
+        "unit_bt_grimaldus_name": "Chaplain Grimaldus",
+        "unit_bt_grimaldus_role": "Chaplain",
+        "unit_bt_grimaldus_description": "Hero of Helsreach. Sustains the crusade line with fervent litanies of endurance and zeal.",
+        "unit_bt_castellan_name": "Castellan",
+        "unit_bt_castellan_role": "Terminator",
+        "unit_bt_castellan_description": "A lone Terminator with a power fist and storm bolter. Speeds pursuit and marks targets.",
+        "unit_bt_crusaders_name": "Crusader Squad",
+        "unit_bt_crusaders_role": "Melee",
+        "unit_bt_crusaders_description": "Zealous frontline melee squad armed with chainswords to overwhelm enemy positions.",
+        "unit_bt_brethren_name": "Sword Brethren",
+        "unit_bt_brethren_role": "Elite",
+        "unit_bt_brethren_description": "The Marshal's household elite, cutting through heavy armour with master-crafted power weapons.",
+        "unit_bt_champion_name": "The Emperor's Champion",
+        "unit_bt_champion_role": "Duelist",
+        "unit_bt_champion_description": "A solitary champion chosen by vision, bearing the Black Sword to slay enemy leaders.",
+        "unit_bt_t2_helbrecht_name": "High Marshal Helbrecht (II)",
+        "unit_bt_t2_helbrecht_role": "Officer II",
+        "unit_bt_t2_helbrecht_description": "Barracks + Armoury. Deploy to lock II. 500 requisition, 45 power, 28s, 6 population.",
+        "unit_bt_t2_grimaldus_name": "Chaplain Grimaldus (II)",
+        "unit_bt_t2_grimaldus_role": "Officer II",
+        "unit_bt_t2_grimaldus_description": "Barracks + Armoury. Deploy to lock II. 500 requisition, 45 power, 28s, 6 population.",
+        "unit_bt_t2_castellan_name": "Castellan (II)",
+        "unit_bt_t2_castellan_role": "Officer II",
+        "unit_bt_t2_castellan_description": "Terminator. Barracks + Armoury. 500 requisition, 45 power, 28s, 6 population.",
+        "unit_bt_t3_helbrecht_name": "High Marshal Helbrecht (III)",
+        "unit_bt_t3_helbrecht_role": "Officer III",
+        "unit_bt_t3_helbrecht_description": "All three military buildings and II deployed once. 850 requisition, 100 power, 40s, 6 population.",
+        "unit_bt_t3_grimaldus_name": "Chaplain Grimaldus (III)",
+        "unit_bt_t3_grimaldus_role": "Officer III",
+        "unit_bt_t3_grimaldus_description": "All three military buildings and II deployed once. 850 requisition, 100 power, 40s, 6 population.",
+        "unit_bt_t3_castellan_name": "Castellan (III)",
+        "unit_bt_t3_castellan_role": "Officer III",
+        "unit_bt_t3_castellan_description": "Terminator. Three buildings, II deployed. 850 requisition, 100 power, 40s, 6 population.",
+        "unit_bt_redemptor_name": "Crusade Redemptor",
+        "unit_bt_redemptor_role": "Walker",
+        "unit_bt_redemptor_description": "Melee +20%, ranged -15%, speed +8%. Vows only, no commander auras or focus.",
+        "unit_bt_gladiator_name": "Templar Gladiator",
+        "unit_bt_gladiator_role": "Tank",
+        "unit_bt_gladiator_description": "Vehicles or heavy infantry within 18: +18% ranged, +1 AP. Otherwise -12% ranged. No vows or auras.",
+        "unit_bt_repulsor_name": "Templar Repulsor Executioner",
+        "unit_bt_repulsor_role": "Heavy Tank",
+        "unit_bt_repulsor_description": "Vehicles or heavy infantry within 18: +18% ranged, +1 AP. Otherwise -12% ranged. No vows or auras.",
+        "unit_bt_terminator_name": "Sword Brethren Terminators",
+        "unit_bt_terminator_role": "Heavy",
+        "unit_bt_terminator_description": "Melee +18%, AP +1, ranged -12%. Stumble and knockdown resistance +10 points. Vows and auras apply."
+      }
+    }
+  ]
+}
